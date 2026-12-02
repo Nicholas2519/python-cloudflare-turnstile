@@ -178,3 +178,7 @@ This package uses [Peak](https://peak.fo/?utm_source=github&utm_medium=readme&ut
 ## License
 
 MIT
+
+## Getting a token from the command line
+
+`examples/turnstile_token_cli.py` prints a token for a given url and sitekey, optionally through a proxy.
